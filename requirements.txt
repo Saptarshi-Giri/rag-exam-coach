@@ -1,0 +1,9 @@
+langgraph
+langchain-groq
+langchain-community
+chromadb
+sentence-transformers
+streamlit
+python-dotenv
+duckduckgo-search
+ragas
